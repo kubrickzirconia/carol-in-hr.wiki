@@ -6,18 +6,19 @@ To check that all of the methods were working as expected, I created the followi
 
 #### Creating a new PA0006 entry for an existing employee
 
-* Employee number 00015151 exists in the SAP system, but does not yet have a PA0006 entry. Send a URI request that creates an entry in PA0006 for employee 00015151. This entry should be visible in transactions PA30 and SE16.
+> Employee number 00015151 exists in the SAP system, but does not yet have a PA0006 entry. Send a URI request that creates > an entry in PA0006 for employee 00015151. This entry should be visible in transactions PA30 and SE16.
 
 #### Reading a single entry and Querying multiple entries
 
-* Employee number 00096961 has moved house many times, resulting in several delimited PA0006 entries under this employee number. Send 2 URI requests: one which retrieves the most recent PA0006 entry, and one which retrieves several previous, delimited entries. 
+> Employee number 00096961 has moved house many times, resulting in several delimited PA0006 entries under this employee 
+> number. Send 2 URI requests: one which retrieves the most recent PA0006 entry, and one which retrieves several previous, > delimited entries. 
 
 #### Updating a PA0006 entry without delimiting the entry
 
-* Employee number 00045454 has changed their mobile number, but not their address. Update their current address data to add their new mobile number. Do not delimit the entry. 
+> Employee number 00045454 has changed their mobile number, but not their address. Update their current address data to ? > add their new mobile number. Do not delimit the entry. 
 
 #### Delimiting an entry
 
-* Employee number 00099911 is moving house. Delimit their current address data.
+> Employee number 00099911 is moving house. Delimit their current address data.
 
 ## Testing on Invalid Data
