@@ -16,7 +16,9 @@ To check that all of the methods were working as expected, I created the followi
 
 ![](https://github.com/kubrickzirconia/carol-in-hr/blob/master/images/update%20http%20request.JPG)
 
-https://github.com/kubrickzirconia/carol-in-hr/blob/master/images/update%20before.JPG
+Using the HTTP request, the TELNR field for the given employee was changed:
+
+![](https://github.com/kubrickzirconia/carol-in-hr/blob/master/images/update%20before.JPG)
 
 ![](https://github.com/kubrickzirconia/carol-in-hr/blob/master/images/update%20completed.JPG)
 
