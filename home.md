@@ -1,7 +1,5 @@
 # carol-in-hr wiki
 
-# carol-in-hr
-
 [Step by Step Building the Service][5]
 
 [Testing the Service][6]
