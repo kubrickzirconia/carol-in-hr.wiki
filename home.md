@@ -28,6 +28,6 @@ As such, the OData service must have functionality to allow a filter by employee
 [1]: https://github.com/kubrickzirconia/carol-in-hr/blob/master/Functional%20Specification.pdf
 [2]: https://github.com/kubrickzirconia/carol-in-hr/wiki
 [3]: https://github.com/kubrickzirconia/carol-in-hr/tree/master/methods
-[4]: https://github.com/kubrickzirconia/carol-in-hr/blob/master/OData%20Service%20Presentation.pdf
+[4]: https://github.com/kubrickzirconia/carol-in-hr/blob/master/OData%20Service%20presentation.pdf
 [5]: https://github.com/kubrickzirconia/carol-in-hr/wiki/step-by-step
 [6]: https://github.com/kubrickzirconia/carol-in-hr/wiki/testing
