@@ -23,12 +23,12 @@ From the SAP Gateway Builder, expand the Service Implementation folder and right
 
 ## Activating and Maintaining the Service
 
-/iwfnd/maint_service
+Navigate to Activate and Maintain Services (tcode: /iwfnd/maint_service) and click on the Add Service button to find and activate the service.
 
 ![](https://github.com/kubrickzirconia/carol-in-hr/blob/master/images/activate%20service.JPG)
+
+Ensure that a System Alias exists for the service. Then, click the SAP Gateway Client button to test the service.
 
 ![](https://github.com/kubrickzirconia/carol-in-hr/blob/master/images/sap%20gateway%20client%20button.JPG)
 
 ![](https://github.com/kubrickzirconia/carol-in-hr/blob/master/images/sap%20gateway%20client.JPG)
-
-![](https://github.com/kubrickzirconia/carol-in-hr/blob/master/images/system%20aliases.JPG)
