@@ -6,7 +6,7 @@
 
 [Functional Specification][1]
 
-Technical Specification
+[Technical Specification][7]
 
 [PowerPoint Presentation][4]
 
@@ -31,3 +31,4 @@ As such, the OData service must have functionality to allow a filter by employee
 [4]: https://github.com/kubrickzirconia/carol-in-hr/blob/master/OData%20Service%20presentation.pdf
 [5]: https://github.com/kubrickzirconia/carol-in-hr/wiki/step-by-step
 [6]: https://github.com/kubrickzirconia/carol-in-hr/wiki/testing
+[7]: https://github.com/kubrickzirconia/carol-in-hr/blob/master/Technical%20Specification.pdf
