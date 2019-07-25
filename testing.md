@@ -10,6 +10,14 @@ To check that all of the methods were working as expected, I created the followi
 
 > Employee number 1312 has moved house many times, resulting in several delimited PA0006 entries under this employee number. Send 2 URI requests: one which retrieves the most recent PA0006 entry, and one which retrieves several previous, delimited entries. 
 
+This request uses the GET_ENTITY method, retrieving the valid address entry for that employee:
+
+![](https://github.com/kubrickzirconia/carol-in-hr/blob/master/images/get%20entity%20single.JPG)
+
+This request uses the GET_ENTITYSET method, retrieving all entries for the employee, including the delimited ones:
+
+![](https://github.com/kubrickzirconia/carol-in-hr/blob/master/images/getentityset%20http%20request.JPG)
+
 ## Updating a PA0006 entry without delimiting the entry
 
 > Employee number 1311's address was entered incorrectly into the system. Update their PA0006 entry to add the correct mobile number. Do not delimit the entry. 
